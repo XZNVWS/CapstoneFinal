@@ -1,0 +1,1252 @@
+[
+  {
+    "ref_sku": "CSW-CF06-MB3",
+    "rank_no": 1,
+    "rec_ref_sku": "CSW-GS08-STC",
+    "rec_sku_induk": "CSW-GS08",
+    "source": "rule",
+    "support_pct": 0.75,
+    "confidence": 0.1452,
+    "lift_score": 4.8387
+  },
+  {
+    "ref_sku": "CSW-CF06-MB3",
+    "rank_no": 2,
+    "rec_ref_sku": "CSW-GS08-STB",
+    "rec_sku_induk": "CSW-GS08",
+    "source": "rule",
+    "support_pct": 0.67,
+    "confidence": 0.129,
+    "lift_score": 3.7311
+  },
+  {
+    "ref_sku": "CSW-CF06-MB3",
+    "rank_no": 3,
+    "rec_ref_sku": "CSW-MW07-CHM",
+    "rec_sku_induk": "CSW-MW07",
+    "source": "rule",
+    "support_pct": 0.5,
+    "confidence": 0.0968,
+    "lift_score": 1.7463
+  },
+  {
+    "ref_sku": "CSW-CF06-MB3",
+    "rank_no": 4,
+    "rec_ref_sku": "CSW-MW07-ZPN",
+    "rec_sku_induk": "CSW-MW07",
+    "source": "rule",
+    "support_pct": 0.46,
+    "confidence": 0.0887,
+    "lift_score": 1.7309
+  },
+  {
+    "ref_sku": "CSW-CF06-MB3",
+    "rank_no": 5,
+    "rec_ref_sku": "CSW-GS08-STA",
+    "rec_sku_induk": "CSW-GS08",
+    "source": "rule",
+    "support_pct": 0.38,
+    "confidence": 0.0726,
+    "lift_score": 3.0033
+  },
+  {
+    "ref_sku": "CSW-CF06-SSK",
+    "rank_no": 1,
+    "rec_ref_sku": "CSW-MW07-CBR",
+    "rec_sku_induk": "CSW-MW07",
+    "source": "rule",
+    "support_pct": 0.83,
+    "confidence": 0.1242,
+    "lift_score": 2.042
+  },
+  {
+    "ref_sku": "CSW-CF06-SSK",
+    "rank_no": 2,
+    "rec_ref_sku": "CSW-GS08-STA",
+    "rec_sku_induk": "CSW-GS08",
+    "source": "rule",
+    "support_pct": 0.62,
+    "confidence": 0.0932,
+    "lift_score": 3.8552
+  },
+  {
+    "ref_sku": "CSW-CF06-SSK",
+    "rank_no": 3,
+    "rec_ref_sku": "CSW-GS08-STB",
+    "rec_sku_induk": "CSW-GS08",
+    "source": "rule",
+    "support_pct": 0.62,
+    "confidence": 0.0932,
+    "lift_score": 2.694
+  },
+  {
+    "ref_sku": "CSW-CF06-SSK",
+    "rank_no": 4,
+    "rec_ref_sku": "CSW-MW07-ZPN",
+    "rec_sku_induk": "CSW-MW07",
+    "source": "rule",
+    "support_pct": 0.62,
+    "confidence": 0.0932,
+    "lift_score": 1.8179
+  },
+  {
+    "ref_sku": "CSW-CF06-SSK",
+    "rank_no": 5,
+    "rec_ref_sku": "CSW-TB01-CBL",
+    "rec_sku_induk": "CSW-TB01",
+    "source": "rule",
+    "support_pct": 0.62,
+    "confidence": 0.0932,
+    "lift_score": 1.72
+  },
+  {
+    "ref_sku": "CSW-CF06-STP",
+    "rank_no": 1,
+    "rec_ref_sku": "CSW-GS08-STC",
+    "rec_sku_induk": "CSW-GS08",
+    "source": "rule",
+    "support_pct": 0.58,
+    "confidence": 0.1022,
+    "lift_score": 3.4063
+  },
+  {
+    "ref_sku": "CSW-CF06-STP",
+    "rank_no": 2,
+    "rec_ref_sku": "CSW-GS08-STB",
+    "rec_sku_induk": "CSW-GS08",
+    "source": "rule",
+    "support_pct": 0.58,
+    "confidence": 0.1022,
+    "lift_score": 2.9549
+  },
+  {
+    "ref_sku": "CSW-CF06-STP",
+    "rank_no": 3,
+    "rec_ref_sku": "CSW-MW07-CHM",
+    "rec_sku_induk": "CSW-MW07",
+    "source": "rule",
+    "support_pct": 0.58,
+    "confidence": 0.1022,
+    "lift_score": 1.844
+  },
+  {
+    "ref_sku": "CSW-CF06-STP",
+    "rank_no": 4,
+    "rec_ref_sku": "CSW-GS08-STA",
+    "rec_sku_induk": "CSW-GS08",
+    "source": "rule",
+    "support_pct": 0.54,
+    "confidence": 0.0949,
+    "lift_score": 3.9265
+  },
+  {
+    "ref_sku": "CSW-CF06-STP",
+    "rank_no": 5,
+    "rec_ref_sku": "CSW-MW07-ZPN",
+    "rec_sku_induk": "CSW-MW07",
+    "source": "rule",
+    "support_pct": 0.54,
+    "confidence": 0.0949,
+    "lift_score": 1.8515
+  },
+  {
+    "ref_sku": "CSW-GS08-STA",
+    "rank_no": 1,
+    "rec_ref_sku": "CSW-CF06-SSK",
+    "rec_sku_induk": "CSW-CF06",
+    "source": "rule",
+    "support_pct": 0.62,
+    "confidence": 0.2586,
+    "lift_score": 3.8552
+  },
+  {
+    "ref_sku": "CSW-GS08-STA",
+    "rank_no": 2,
+    "rec_ref_sku": "CSW-MW07-CHM",
+    "rec_sku_induk": "CSW-MW07",
+    "source": "rule",
+    "support_pct": 0.54,
+    "confidence": 0.2241,
+    "lift_score": 4.0446
+  },
+  {
+    "ref_sku": "CSW-GS08-STA",
+    "rank_no": 3,
+    "rec_ref_sku": "CSW-CF06-STP",
+    "rec_sku_induk": "CSW-CF06",
+    "source": "rule",
+    "support_pct": 0.54,
+    "confidence": 0.2241,
+    "lift_score": 3.9265
+  },
+  {
+    "ref_sku": "CSW-GS08-STA",
+    "rank_no": 4,
+    "rec_ref_sku": "CSW-CF06-MB3",
+    "rec_sku_induk": "CSW-CF06",
+    "source": "rule",
+    "support_pct": 0.38,
+    "confidence": 0.1552,
+    "lift_score": 3.0033
+  },
+  {
+    "ref_sku": "CSW-GS08-STA",
+    "rank_no": 5,
+    "rec_ref_sku": "CSW-MW07-CBR",
+    "rec_sku_induk": "CSW-MW07",
+    "source": "rule",
+    "support_pct": 0.33,
+    "confidence": 0.1379,
+    "lift_score": 2.2674
+  },
+  {
+    "ref_sku": "CSW-GS08-STB",
+    "rank_no": 1,
+    "rec_ref_sku": "CSW-CF06-MB3",
+    "rec_sku_induk": "CSW-CF06",
+    "source": "rule",
+    "support_pct": 0.67,
+    "confidence": 0.1928,
+    "lift_score": 3.7311
+  },
+  {
+    "ref_sku": "CSW-GS08-STB",
+    "rank_no": 2,
+    "rec_ref_sku": "CSW-CF06-SSK",
+    "rec_sku_induk": "CSW-CF06",
+    "source": "rule",
+    "support_pct": 0.62,
+    "confidence": 0.1807,
+    "lift_score": 2.694
+  },
+  {
+    "ref_sku": "CSW-GS08-STB",
+    "rank_no": 3,
+    "rec_ref_sku": "CSW-CF06-STP",
+    "rec_sku_induk": "CSW-CF06",
+    "source": "rule",
+    "support_pct": 0.58,
+    "confidence": 0.1687,
+    "lift_score": 2.9549
+  },
+  {
+    "ref_sku": "CSW-GS08-STB",
+    "rank_no": 4,
+    "rec_ref_sku": "CSW-MW07-CHM",
+    "rec_sku_induk": "CSW-MW07",
+    "source": "rule",
+    "support_pct": 0.5,
+    "confidence": 0.1446,
+    "lift_score": 2.6089
+  },
+  {
+    "ref_sku": "CSW-GS08-STB",
+    "rank_no": 5,
+    "rec_ref_sku": "CSW-MW07-ZPN",
+    "rec_sku_induk": "CSW-MW07",
+    "source": "rule",
+    "support_pct": 0.46,
+    "confidence": 0.1325,
+    "lift_score": 2.586
+  },
+  {
+    "ref_sku": "CSW-GS08-STC",
+    "rank_no": 1,
+    "rec_ref_sku": "CSW-CF06-MB3",
+    "rec_sku_induk": "CSW-CF06",
+    "source": "rule",
+    "support_pct": 0.75,
+    "confidence": 0.25,
+    "lift_score": 4.8387
+  },
+  {
+    "ref_sku": "CSW-GS08-STC",
+    "rank_no": 2,
+    "rec_ref_sku": "CSW-CF06-STP",
+    "rec_sku_induk": "CSW-CF06",
+    "source": "rule",
+    "support_pct": 0.58,
+    "confidence": 0.1944,
+    "lift_score": 3.4063
+  },
+  {
+    "ref_sku": "CSW-GS08-STC",
+    "rank_no": 3,
+    "rec_ref_sku": "CSW-MW07-CBR",
+    "rec_sku_induk": "CSW-MW07",
+    "source": "rule",
+    "support_pct": 0.58,
+    "confidence": 0.1944,
+    "lift_score": 3.1963
+  },
+  {
+    "ref_sku": "CSW-GS08-STC",
+    "rank_no": 4,
+    "rec_ref_sku": "CSW-MW07-ZPN",
+    "rec_sku_induk": "CSW-MW07",
+    "source": "rule",
+    "support_pct": 0.46,
+    "confidence": 0.1528,
+    "lift_score": 2.981
+  },
+  {
+    "ref_sku": "CSW-GS08-STC",
+    "rank_no": 5,
+    "rec_ref_sku": "CSW-MW07-CHM",
+    "rec_sku_induk": "CSW-MW07",
+    "source": "rule",
+    "support_pct": 0.46,
+    "confidence": 0.1528,
+    "lift_score": 2.7569
+  },
+  {
+    "ref_sku": "CSW-KC03-CBR",
+    "rank_no": 1,
+    "rec_ref_sku": "CSW-SC05-KJB",
+    "rec_sku_induk": "CSW-SC05",
+    "source": "rule",
+    "support_pct": 1.21,
+    "confidence": 0.1169,
+    "lift_score": 1.2363
+  },
+  {
+    "ref_sku": "CSW-KC03-CBR",
+    "rank_no": 2,
+    "rec_ref_sku": "CSW-PC02-MQP",
+    "rec_sku_induk": "CSW-PC02",
+    "source": "rule",
+    "support_pct": 1.12,
+    "confidence": 0.1089,
+    "lift_score": 1.2746
+  },
+  {
+    "ref_sku": "CSW-KC03-CBR",
+    "rank_no": 3,
+    "rec_ref_sku": "CSW-PC02-LCI",
+    "rec_sku_induk": "CSW-PC02",
+    "source": "rule",
+    "support_pct": 0.96,
+    "confidence": 0.0927,
+    "lift_score": 1.2031
+  },
+  {
+    "ref_sku": "CSW-KC03-CBR",
+    "rank_no": 4,
+    "rec_ref_sku": "CSW-PS04-MWO",
+    "rec_sku_induk": "CSW-PS04",
+    "source": "rule",
+    "support_pct": 0.96,
+    "confidence": 0.0927,
+    "lift_score": 1.0701
+  },
+  {
+    "ref_sku": "CSW-KC03-CBR",
+    "rank_no": 5,
+    "rec_ref_sku": "CSW-PS04-CNC",
+    "rec_sku_induk": "CSW-PS04",
+    "source": "rule",
+    "support_pct": 0.92,
+    "confidence": 0.0887,
+    "lift_score": 1.0335
+  },
+  {
+    "ref_sku": "CSW-KC03-CNM",
+    "rank_no": 1,
+    "rec_ref_sku": "CSW-SC05-SSC",
+    "rec_sku_induk": "CSW-SC05",
+    "source": "rule",
+    "support_pct": 1.25,
+    "confidence": 0.1167,
+    "lift_score": 1.0859
+  },
+  {
+    "ref_sku": "CSW-KC03-CNM",
+    "rank_no": 2,
+    "rec_ref_sku": "CSW-PS04-MWO",
+    "rec_sku_induk": "CSW-PS04",
+    "source": "rule",
+    "support_pct": 1.04,
+    "confidence": 0.0973,
+    "lift_score": 1.1224
+  },
+  {
+    "ref_sku": "CSW-KC03-CNM",
+    "rank_no": 3,
+    "rec_ref_sku": "CSW-SC05-KJB",
+    "rec_sku_induk": "CSW-SC05",
+    "source": "rule",
+    "support_pct": 0.92,
+    "confidence": 0.0856,
+    "lift_score": 0.9051
+  },
+  {
+    "ref_sku": "CSW-KC03-CNM",
+    "rank_no": 4,
+    "rec_ref_sku": "CSW-PC02-MQB",
+    "rec_sku_induk": "CSW-PC02",
+    "source": "rule",
+    "support_pct": 0.83,
+    "confidence": 0.0778,
+    "lift_score": 0.9201
+  },
+  {
+    "ref_sku": "CSW-KC03-CNM",
+    "rank_no": 5,
+    "rec_ref_sku": "CSW-PC02-LCI",
+    "rec_sku_induk": "CSW-PC02",
+    "source": "rule",
+    "support_pct": 0.79,
+    "confidence": 0.0739,
+    "lift_score": 0.9591
+  },
+  {
+    "ref_sku": "CSW-KC03-MCT",
+    "rank_no": 1,
+    "rec_ref_sku": "CSW-PS04-BPS",
+    "rec_sku_induk": "CSW-PS04",
+    "source": "rule",
+    "support_pct": 1.17,
+    "confidence": 0.1202,
+    "lift_score": 1.4944
+  },
+  {
+    "ref_sku": "CSW-KC03-MCT",
+    "rank_no": 2,
+    "rec_ref_sku": "CSW-SC05-SSC",
+    "rec_sku_induk": "CSW-SC05",
+    "source": "rule",
+    "support_pct": 1.04,
+    "confidence": 0.1073,
+    "lift_score": 0.9981
+  },
+  {
+    "ref_sku": "CSW-KC03-MCT",
+    "rank_no": 3,
+    "rec_ref_sku": "CSW-SC05-OJP",
+    "rec_sku_induk": "CSW-SC05",
+    "source": "rule",
+    "support_pct": 0.96,
+    "confidence": 0.0987,
+    "lift_score": 0.9514
+  },
+  {
+    "ref_sku": "CSW-KC03-MCT",
+    "rank_no": 4,
+    "rec_ref_sku": "CSW-PC02-MQP",
+    "rec_sku_induk": "CSW-PC02",
+    "source": "rule",
+    "support_pct": 0.88,
+    "confidence": 0.0901,
+    "lift_score": 1.0552
+  },
+  {
+    "ref_sku": "CSW-KC03-MCT",
+    "rank_no": 5,
+    "rec_ref_sku": "CSW-PS04-CNC",
+    "rec_sku_induk": "CSW-PS04",
+    "source": "rule",
+    "support_pct": 0.88,
+    "confidence": 0.0901,
+    "lift_score": 1.05
+  },
+  {
+    "ref_sku": "CSW-MW07-CBR",
+    "rank_no": 1,
+    "rec_ref_sku": "CSW-CF06-SSK",
+    "rec_sku_induk": "CSW-CF06",
+    "source": "rule",
+    "support_pct": 0.83,
+    "confidence": 0.137,
+    "lift_score": 2.042
+  },
+  {
+    "ref_sku": "CSW-MW07-CBR",
+    "rank_no": 2,
+    "rec_ref_sku": "CSW-PC02-MQB",
+    "rec_sku_induk": "CSW-PC02",
+    "source": "rule",
+    "support_pct": 0.83,
+    "confidence": 0.137,
+    "lift_score": 1.6195
+  },
+  {
+    "ref_sku": "CSW-MW07-CBR",
+    "rank_no": 3,
+    "rec_ref_sku": "CSW-PC02-MQP",
+    "rec_sku_induk": "CSW-PC02",
+    "source": "rule",
+    "support_pct": 0.83,
+    "confidence": 0.137,
+    "lift_score": 1.6037
+  },
+  {
+    "ref_sku": "CSW-MW07-CBR",
+    "rank_no": 4,
+    "rec_ref_sku": "CSW-SC05-SSC",
+    "rec_sku_induk": "CSW-SC05",
+    "source": "rule",
+    "support_pct": 0.62,
+    "confidence": 0.1027,
+    "lift_score": 0.9557
+  },
+  {
+    "ref_sku": "CSW-MW07-CBR",
+    "rank_no": 5,
+    "rec_ref_sku": "CSW-GS08-STC",
+    "rec_sku_induk": "CSW-GS08",
+    "source": "rule",
+    "support_pct": 0.58,
+    "confidence": 0.0959,
+    "lift_score": 3.1963
+  },
+  {
+    "ref_sku": "CSW-MW07-CHM",
+    "rank_no": 1,
+    "rec_ref_sku": "CSW-PC02-MQB",
+    "rec_sku_induk": "CSW-PC02",
+    "source": "rule",
+    "support_pct": 0.88,
+    "confidence": 0.1579,
+    "lift_score": 1.8667
+  },
+  {
+    "ref_sku": "CSW-MW07-CHM",
+    "rank_no": 2,
+    "rec_ref_sku": "CSW-PC02-MQP",
+    "rec_sku_induk": "CSW-PC02",
+    "source": "rule",
+    "support_pct": 0.62,
+    "confidence": 0.1128,
+    "lift_score": 1.3204
+  },
+  {
+    "ref_sku": "CSW-MW07-CHM",
+    "rank_no": 3,
+    "rec_ref_sku": "CSW-CF06-STP",
+    "rec_sku_induk": "CSW-CF06",
+    "source": "rule",
+    "support_pct": 0.58,
+    "confidence": 0.1053,
+    "lift_score": 1.844
+  },
+  {
+    "ref_sku": "CSW-MW07-CHM",
+    "rank_no": 4,
+    "rec_ref_sku": "CSW-GS08-STA",
+    "rec_sku_induk": "CSW-GS08",
+    "source": "rule",
+    "support_pct": 0.54,
+    "confidence": 0.0977,
+    "lift_score": 4.0446
+  },
+  {
+    "ref_sku": "CSW-MW07-CHM",
+    "rank_no": 5,
+    "rec_ref_sku": "CSW-SC05-OJP",
+    "rec_sku_induk": "CSW-SC05",
+    "source": "rule",
+    "support_pct": 0.54,
+    "confidence": 0.0977,
+    "lift_score": 0.9421
+  },
+  {
+    "ref_sku": "CSW-MW07-ZPN",
+    "rank_no": 1,
+    "rec_ref_sku": "CSW-CF06-SSK",
+    "rec_sku_induk": "CSW-CF06",
+    "source": "rule",
+    "support_pct": 0.62,
+    "confidence": 0.122,
+    "lift_score": 1.8179
+  },
+  {
+    "ref_sku": "CSW-MW07-ZPN",
+    "rank_no": 2,
+    "rec_ref_sku": "CSW-CF06-STP",
+    "rec_sku_induk": "CSW-CF06",
+    "source": "rule",
+    "support_pct": 0.54,
+    "confidence": 0.1057,
+    "lift_score": 1.8515
+  },
+  {
+    "ref_sku": "CSW-MW07-ZPN",
+    "rank_no": 3,
+    "rec_ref_sku": "CSW-PC02-LCI",
+    "rec_sku_induk": "CSW-PC02",
+    "source": "rule",
+    "support_pct": 0.54,
+    "confidence": 0.1057,
+    "lift_score": 1.3711
+  },
+  {
+    "ref_sku": "CSW-MW07-ZPN",
+    "rank_no": 4,
+    "rec_ref_sku": "CSW-PC02-MQP",
+    "rec_sku_induk": "CSW-PC02",
+    "source": "rule",
+    "support_pct": 0.54,
+    "confidence": 0.1057,
+    "lift_score": 1.2374
+  },
+  {
+    "ref_sku": "CSW-MW07-ZPN",
+    "rank_no": 5,
+    "rec_ref_sku": "CSW-SC05-OJP",
+    "rec_sku_induk": "CSW-SC05",
+    "source": "rule",
+    "support_pct": 0.54,
+    "confidence": 0.1057,
+    "lift_score": 1.0187
+  },
+  {
+    "ref_sku": "CSW-PC02-LCI",
+    "rank_no": 1,
+    "rec_ref_sku": "CSW-TB01-CBK",
+    "rec_sku_induk": "CSW-TB01",
+    "source": "rule",
+    "support_pct": 1.0,
+    "confidence": 0.1297,
+    "lift_score": 2.7312
+  },
+  {
+    "ref_sku": "CSW-PC02-LCI",
+    "rank_no": 2,
+    "rec_ref_sku": "CSW-KC03-CBR",
+    "rec_sku_induk": "CSW-KC03",
+    "source": "rule",
+    "support_pct": 0.96,
+    "confidence": 0.1243,
+    "lift_score": 1.2031
+  },
+  {
+    "ref_sku": "CSW-PC02-LCI",
+    "rank_no": 3,
+    "rec_ref_sku": "CSW-TB01-SG",
+    "rec_sku_induk": "CSW-TB01",
+    "source": "rule",
+    "support_pct": 0.83,
+    "confidence": 0.1081,
+    "lift_score": 2.1094
+  },
+  {
+    "ref_sku": "CSW-PC02-LCI",
+    "rank_no": 4,
+    "rec_ref_sku": "CSW-KC03-MCT",
+    "rec_sku_induk": "CSW-KC03",
+    "source": "rule",
+    "support_pct": 0.83,
+    "confidence": 0.1081,
+    "lift_score": 1.1136
+  },
+  {
+    "ref_sku": "CSW-PC02-LCI",
+    "rank_no": 5,
+    "rec_ref_sku": "CSW-KC03-CNM",
+    "rec_sku_induk": "CSW-KC03",
+    "source": "rule",
+    "support_pct": 0.79,
+    "confidence": 0.1027,
+    "lift_score": 0.9591
+  },
+  {
+    "ref_sku": "CSW-PC02-MQB",
+    "rank_no": 1,
+    "rec_ref_sku": "CSW-TB01-BW",
+    "rec_sku_induk": "CSW-TB01",
+    "source": "rule",
+    "support_pct": 1.17,
+    "confidence": 0.1379,
+    "lift_score": 2.6696
+  },
+  {
+    "ref_sku": "CSW-PC02-MQB",
+    "rank_no": 2,
+    "rec_ref_sku": "CSW-MW07-CHM",
+    "rec_sku_induk": "CSW-MW07",
+    "source": "rule",
+    "support_pct": 0.88,
+    "confidence": 0.1034,
+    "lift_score": 1.8667
+  },
+  {
+    "ref_sku": "CSW-PC02-MQB",
+    "rank_no": 3,
+    "rec_ref_sku": "CSW-MW07-CBR",
+    "rec_sku_induk": "CSW-MW07",
+    "source": "rule",
+    "support_pct": 0.83,
+    "confidence": 0.0985,
+    "lift_score": 1.6195
+  },
+  {
+    "ref_sku": "CSW-PC02-MQB",
+    "rank_no": 4,
+    "rec_ref_sku": "CSW-KC03-CNM",
+    "rec_sku_induk": "CSW-KC03",
+    "source": "rule",
+    "support_pct": 0.83,
+    "confidence": 0.0985,
+    "lift_score": 0.9201
+  },
+  {
+    "ref_sku": "CSW-PC02-MQB",
+    "rank_no": 5,
+    "rec_ref_sku": "CSW-KC03-CBR",
+    "rec_sku_induk": "CSW-KC03",
+    "source": "rule",
+    "support_pct": 0.79,
+    "confidence": 0.0936,
+    "lift_score": 0.9058
+  },
+  {
+    "ref_sku": "CSW-PC02-MQP",
+    "rank_no": 1,
+    "rec_ref_sku": "CSW-KC03-CBR",
+    "rec_sku_induk": "CSW-KC03",
+    "source": "rule",
+    "support_pct": 1.12,
+    "confidence": 0.1317,
+    "lift_score": 1.2746
+  },
+  {
+    "ref_sku": "CSW-PC02-MQP",
+    "rank_no": 2,
+    "rec_ref_sku": "CSW-SC05-OJP",
+    "rec_sku_induk": "CSW-SC05",
+    "source": "rule",
+    "support_pct": 1.0,
+    "confidence": 0.1171,
+    "lift_score": 1.1284
+  },
+  {
+    "ref_sku": "CSW-PC02-MQP",
+    "rank_no": 3,
+    "rec_ref_sku": "CSW-KC03-MCT",
+    "rec_sku_induk": "CSW-KC03",
+    "source": "rule",
+    "support_pct": 0.88,
+    "confidence": 0.1024,
+    "lift_score": 1.0552
+  },
+  {
+    "ref_sku": "CSW-PC02-MQP",
+    "rank_no": 4,
+    "rec_ref_sku": "CSW-MW07-CBR",
+    "rec_sku_induk": "CSW-MW07",
+    "source": "rule",
+    "support_pct": 0.83,
+    "confidence": 0.0976,
+    "lift_score": 1.6037
+  },
+  {
+    "ref_sku": "CSW-PC02-MQP",
+    "rank_no": 5,
+    "rec_ref_sku": "CSW-KC03-CNM",
+    "rec_sku_induk": "CSW-KC03",
+    "source": "rule",
+    "support_pct": 0.71,
+    "confidence": 0.0829,
+    "lift_score": 0.7744
+  },
+  {
+    "ref_sku": "CSW-PS04-BPS",
+    "rank_no": 1,
+    "rec_ref_sku": "CSW-SC05-OJP",
+    "rec_sku_induk": "CSW-SC05",
+    "source": "rule",
+    "support_pct": 1.29,
+    "confidence": 0.1606,
+    "lift_score": 1.5482
+  },
+  {
+    "ref_sku": "CSW-PS04-BPS",
+    "rank_no": 2,
+    "rec_ref_sku": "CSW-KC03-MCT",
+    "rec_sku_induk": "CSW-KC03",
+    "source": "rule",
+    "support_pct": 1.17,
+    "confidence": 0.1451,
+    "lift_score": 1.4944
+  },
+  {
+    "ref_sku": "CSW-PS04-BPS",
+    "rank_no": 3,
+    "rec_ref_sku": "CSW-SC05-KJB",
+    "rec_sku_induk": "CSW-SC05",
+    "source": "rule",
+    "support_pct": 1.08,
+    "confidence": 0.1347,
+    "lift_score": 1.4243
+  },
+  {
+    "ref_sku": "CSW-PS04-BPS",
+    "rank_no": 4,
+    "rec_ref_sku": "CSW-SC05-SSC",
+    "rec_sku_induk": "CSW-SC05",
+    "source": "rule",
+    "support_pct": 1.04,
+    "confidence": 0.1295,
+    "lift_score": 1.205
+  },
+  {
+    "ref_sku": "CSW-PS04-BPS",
+    "rank_no": 5,
+    "rec_ref_sku": "CSW-KC03-CBR",
+    "rec_sku_induk": "CSW-KC03",
+    "source": "rule",
+    "support_pct": 0.62,
+    "confidence": 0.0777,
+    "lift_score": 0.7521
+  },
+  {
+    "ref_sku": "CSW-PS04-CNC",
+    "rank_no": 1,
+    "rec_ref_sku": "CSW-SC05-OJP",
+    "rec_sku_induk": "CSW-SC05",
+    "source": "rule",
+    "support_pct": 1.21,
+    "confidence": 0.1408,
+    "lift_score": 1.3569
+  },
+  {
+    "ref_sku": "CSW-PS04-CNC",
+    "rank_no": 2,
+    "rec_ref_sku": "CSW-SC05-SSC",
+    "rec_sku_induk": "CSW-SC05",
+    "source": "rule",
+    "support_pct": 1.08,
+    "confidence": 0.1262,
+    "lift_score": 1.1741
+  },
+  {
+    "ref_sku": "CSW-PS04-CNC",
+    "rank_no": 3,
+    "rec_ref_sku": "CSW-KC03-CBR",
+    "rec_sku_induk": "CSW-KC03",
+    "source": "rule",
+    "support_pct": 0.92,
+    "confidence": 0.1068,
+    "lift_score": 1.0335
+  },
+  {
+    "ref_sku": "CSW-PS04-CNC",
+    "rank_no": 4,
+    "rec_ref_sku": "CSW-SC05-KJB",
+    "rec_sku_induk": "CSW-SC05",
+    "source": "rule",
+    "support_pct": 0.88,
+    "confidence": 0.1019,
+    "lift_score": 1.0778
+  },
+  {
+    "ref_sku": "CSW-PS04-CNC",
+    "rank_no": 5,
+    "rec_ref_sku": "CSW-KC03-MCT",
+    "rec_sku_induk": "CSW-KC03",
+    "source": "rule",
+    "support_pct": 0.88,
+    "confidence": 0.1019,
+    "lift_score": 1.05
+  },
+  {
+    "ref_sku": "CSW-PS04-MWO",
+    "rank_no": 1,
+    "rec_ref_sku": "CSW-SC05-KJB",
+    "rec_sku_induk": "CSW-SC05",
+    "source": "rule",
+    "support_pct": 1.12,
+    "confidence": 0.1298,
+    "lift_score": 1.3724
+  },
+  {
+    "ref_sku": "CSW-PS04-MWO",
+    "rank_no": 2,
+    "rec_ref_sku": "CSW-SC05-SSC",
+    "rec_sku_induk": "CSW-SC05",
+    "source": "rule",
+    "support_pct": 1.12,
+    "confidence": 0.1298,
+    "lift_score": 1.2075
+  },
+  {
+    "ref_sku": "CSW-PS04-MWO",
+    "rank_no": 3,
+    "rec_ref_sku": "CSW-SC05-OJP",
+    "rec_sku_induk": "CSW-SC05",
+    "source": "rule",
+    "support_pct": 1.08,
+    "confidence": 0.125,
+    "lift_score": 1.2048
+  },
+  {
+    "ref_sku": "CSW-PS04-MWO",
+    "rank_no": 4,
+    "rec_ref_sku": "CSW-KC03-CNM",
+    "rec_sku_induk": "CSW-KC03",
+    "source": "rule",
+    "support_pct": 1.04,
+    "confidence": 0.1202,
+    "lift_score": 1.1224
+  },
+  {
+    "ref_sku": "CSW-PS04-MWO",
+    "rank_no": 5,
+    "rec_ref_sku": "CSW-KC03-CBR",
+    "rec_sku_induk": "CSW-KC03",
+    "source": "rule",
+    "support_pct": 0.96,
+    "confidence": 0.1106,
+    "lift_score": 1.0701
+  },
+  {
+    "ref_sku": "CSW-SC05-KJB",
+    "rank_no": 1,
+    "rec_ref_sku": "CSW-KC03-CBR",
+    "rec_sku_induk": "CSW-KC03",
+    "source": "rule",
+    "support_pct": 1.21,
+    "confidence": 0.1278,
+    "lift_score": 1.2363
+  },
+  {
+    "ref_sku": "CSW-SC05-KJB",
+    "rank_no": 2,
+    "rec_ref_sku": "CSW-PS04-MWO",
+    "rec_sku_induk": "CSW-PS04",
+    "source": "rule",
+    "support_pct": 1.12,
+    "confidence": 0.1189,
+    "lift_score": 1.3724
+  },
+  {
+    "ref_sku": "CSW-SC05-KJB",
+    "rank_no": 3,
+    "rec_ref_sku": "CSW-PS04-BPS",
+    "rec_sku_induk": "CSW-PS04",
+    "source": "rule",
+    "support_pct": 1.08,
+    "confidence": 0.1145,
+    "lift_score": 1.4243
+  },
+  {
+    "ref_sku": "CSW-SC05-KJB",
+    "rank_no": 4,
+    "rec_ref_sku": "CSW-KC03-CNM",
+    "rec_sku_induk": "CSW-KC03",
+    "source": "rule",
+    "support_pct": 0.92,
+    "confidence": 0.0969,
+    "lift_score": 0.9051
+  },
+  {
+    "ref_sku": "CSW-SC05-KJB",
+    "rank_no": 5,
+    "rec_ref_sku": "CSW-PS04-CNC",
+    "rec_sku_induk": "CSW-PS04",
+    "source": "rule",
+    "support_pct": 0.88,
+    "confidence": 0.0925,
+    "lift_score": 1.0778
+  },
+  {
+    "ref_sku": "CSW-SC05-OJP",
+    "rank_no": 1,
+    "rec_ref_sku": "CSW-PS04-BPS",
+    "rec_sku_induk": "CSW-PS04",
+    "source": "rule",
+    "support_pct": 1.29,
+    "confidence": 0.1245,
+    "lift_score": 1.5482
+  },
+  {
+    "ref_sku": "CSW-SC05-OJP",
+    "rank_no": 2,
+    "rec_ref_sku": "CSW-PS04-CNC",
+    "rec_sku_induk": "CSW-PS04",
+    "source": "rule",
+    "support_pct": 1.21,
+    "confidence": 0.1165,
+    "lift_score": 1.3569
+  },
+  {
+    "ref_sku": "CSW-SC05-OJP",
+    "rank_no": 3,
+    "rec_ref_sku": "CSW-PS04-MWO",
+    "rec_sku_induk": "CSW-PS04",
+    "source": "rule",
+    "support_pct": 1.08,
+    "confidence": 0.1044,
+    "lift_score": 1.2048
+  },
+  {
+    "ref_sku": "CSW-SC05-OJP",
+    "rank_no": 4,
+    "rec_ref_sku": "CSW-PC02-MQP",
+    "rec_sku_induk": "CSW-PC02",
+    "source": "rule",
+    "support_pct": 1.0,
+    "confidence": 0.0964,
+    "lift_score": 1.1284
+  },
+  {
+    "ref_sku": "CSW-SC05-OJP",
+    "rank_no": 5,
+    "rec_ref_sku": "CSW-KC03-MCT",
+    "rec_sku_induk": "CSW-KC03",
+    "source": "rule",
+    "support_pct": 0.96,
+    "confidence": 0.0924,
+    "lift_score": 0.9514
+  },
+  {
+    "ref_sku": "CSW-SC05-SSC",
+    "rank_no": 1,
+    "rec_ref_sku": "CSW-KC03-CNM",
+    "rec_sku_induk": "CSW-KC03",
+    "source": "rule",
+    "support_pct": 1.25,
+    "confidence": 0.1163,
+    "lift_score": 1.0859
+  },
+  {
+    "ref_sku": "CSW-SC05-SSC",
+    "rank_no": 2,
+    "rec_ref_sku": "CSW-PS04-MWO",
+    "rec_sku_induk": "CSW-PS04",
+    "source": "rule",
+    "support_pct": 1.12,
+    "confidence": 0.1047,
+    "lift_score": 1.2075
+  },
+  {
+    "ref_sku": "CSW-SC05-SSC",
+    "rank_no": 3,
+    "rec_ref_sku": "CSW-PS04-CNC",
+    "rec_sku_induk": "CSW-PS04",
+    "source": "rule",
+    "support_pct": 1.08,
+    "confidence": 0.1008,
+    "lift_score": 1.1741
+  },
+  {
+    "ref_sku": "CSW-SC05-SSC",
+    "rank_no": 4,
+    "rec_ref_sku": "CSW-PS04-BPS",
+    "rec_sku_induk": "CSW-PS04",
+    "source": "rule",
+    "support_pct": 1.04,
+    "confidence": 0.0969,
+    "lift_score": 1.205
+  },
+  {
+    "ref_sku": "CSW-SC05-SSC",
+    "rank_no": 5,
+    "rec_ref_sku": "CSW-KC03-MCT",
+    "rec_sku_induk": "CSW-KC03",
+    "source": "rule",
+    "support_pct": 1.04,
+    "confidence": 0.0969,
+    "lift_score": 0.9981
+  },
+  {
+    "ref_sku": "CSW-TB01-BW",
+    "rank_no": 1,
+    "rec_ref_sku": "CSW-PC02-MQB",
+    "rec_sku_induk": "CSW-PC02",
+    "source": "rule",
+    "support_pct": 1.17,
+    "confidence": 0.2258,
+    "lift_score": 2.6696
+  },
+  {
+    "ref_sku": "CSW-TB01-BW",
+    "rank_no": 2,
+    "rec_ref_sku": "CSW-KC03-MCT",
+    "rec_sku_induk": "CSW-KC03",
+    "source": "rule",
+    "support_pct": 0.83,
+    "confidence": 0.1613,
+    "lift_score": 1.6614
+  },
+  {
+    "ref_sku": "CSW-TB01-BW",
+    "rank_no": 3,
+    "rec_ref_sku": "CSW-KC03-CNM",
+    "rec_sku_induk": "CSW-KC03",
+    "source": "rule",
+    "support_pct": 0.71,
+    "confidence": 0.1371,
+    "lift_score": 1.2803
+  },
+  {
+    "ref_sku": "CSW-TB01-BW",
+    "rank_no": 4,
+    "rec_ref_sku": "CSW-PC02-LCI",
+    "rec_sku_induk": "CSW-PC02",
+    "source": "rule",
+    "support_pct": 0.62,
+    "confidence": 0.121,
+    "lift_score": 1.5693
+  },
+  {
+    "ref_sku": "CSW-TB01-BW",
+    "rank_no": 5,
+    "rec_ref_sku": "CSW-PC02-MQP",
+    "rec_sku_induk": "CSW-PC02",
+    "source": "rule",
+    "support_pct": 0.62,
+    "confidence": 0.121,
+    "lift_score": 1.4162
+  },
+  {
+    "ref_sku": "CSW-TB01-CBK",
+    "rank_no": 1,
+    "rec_ref_sku": "CSW-PC02-LCI",
+    "rec_sku_induk": "CSW-PC02",
+    "source": "rule",
+    "support_pct": 1.0,
+    "confidence": 0.2105,
+    "lift_score": 2.7312
+  },
+  {
+    "ref_sku": "CSW-TB01-CBK",
+    "rank_no": 2,
+    "rec_ref_sku": "CSW-PC02-MQP",
+    "rec_sku_induk": "CSW-PC02",
+    "source": "rule",
+    "support_pct": 0.62,
+    "confidence": 0.1316,
+    "lift_score": 1.5404
+  },
+  {
+    "ref_sku": "CSW-TB01-CBK",
+    "rank_no": 3,
+    "rec_ref_sku": "CSW-KC03-CBR",
+    "rec_sku_induk": "CSW-KC03",
+    "source": "rule",
+    "support_pct": 0.62,
+    "confidence": 0.1316,
+    "lift_score": 1.2733
+  },
+  {
+    "ref_sku": "CSW-TB01-CBK",
+    "rank_no": 4,
+    "rec_ref_sku": "CSW-KC03-CNM",
+    "rec_sku_induk": "CSW-KC03",
+    "source": "rule",
+    "support_pct": 0.58,
+    "confidence": 0.1228,
+    "lift_score": 1.1468
+  },
+  {
+    "ref_sku": "CSW-TB01-CBK",
+    "rank_no": 5,
+    "rec_ref_sku": "CSW-PC02-MQB",
+    "rec_sku_induk": "CSW-PC02",
+    "source": "rule",
+    "support_pct": 0.54,
+    "confidence": 0.114,
+    "lift_score": 1.3482
+  },
+  {
+    "ref_sku": "CSW-TB01-CBL",
+    "rank_no": 1,
+    "rec_ref_sku": "CSW-PC02-MQB",
+    "rec_sku_induk": "CSW-PC02",
+    "source": "rule",
+    "support_pct": 0.75,
+    "confidence": 0.1385,
+    "lift_score": 1.637
+  },
+  {
+    "ref_sku": "CSW-TB01-CBL",
+    "rank_no": 2,
+    "rec_ref_sku": "CSW-KC03-CBR",
+    "rec_sku_induk": "CSW-KC03",
+    "source": "rule",
+    "support_pct": 0.71,
+    "confidence": 0.1308,
+    "lift_score": 1.2655
+  },
+  {
+    "ref_sku": "CSW-TB01-CBL",
+    "rank_no": 3,
+    "rec_ref_sku": "CSW-CF06-SSK",
+    "rec_sku_induk": "CSW-CF06",
+    "source": "rule",
+    "support_pct": 0.62,
+    "confidence": 0.1154,
+    "lift_score": 1.72
+  },
+  {
+    "ref_sku": "CSW-TB01-CBL",
+    "rank_no": 4,
+    "rec_ref_sku": "CSW-PC02-MQP",
+    "rec_sku_induk": "CSW-PC02",
+    "source": "rule",
+    "support_pct": 0.62,
+    "confidence": 0.1154,
+    "lift_score": 1.3508
+  },
+  {
+    "ref_sku": "CSW-TB01-CBL",
+    "rank_no": 5,
+    "rec_ref_sku": "CSW-KC03-CNM",
+    "rec_sku_induk": "CSW-KC03",
+    "source": "rule",
+    "support_pct": 0.54,
+    "confidence": 0.1,
+    "lift_score": 0.9339
+  },
+  {
+    "ref_sku": "CSW-TB01-SG",
+    "rank_no": 1,
+    "rec_ref_sku": "CSW-PC02-LCI",
+    "rec_sku_induk": "CSW-PC02",
+    "source": "rule",
+    "support_pct": 0.83,
+    "confidence": 0.1626,
+    "lift_score": 2.1094
+  },
+  {
+    "ref_sku": "CSW-TB01-SG",
+    "rank_no": 2,
+    "rec_ref_sku": "CSW-KC03-CBR",
+    "rec_sku_induk": "CSW-KC03",
+    "source": "rule",
+    "support_pct": 0.71,
+    "confidence": 0.1382,
+    "lift_score": 1.3375
+  },
+  {
+    "ref_sku": "CSW-TB01-SG",
+    "rank_no": 3,
+    "rec_ref_sku": "CSW-KC03-MCT",
+    "rec_sku_induk": "CSW-KC03",
+    "source": "rule",
+    "support_pct": 0.67,
+    "confidence": 0.1301,
+    "lift_score": 1.3399
+  },
+  {
+    "ref_sku": "CSW-TB01-SG",
+    "rank_no": 4,
+    "rec_ref_sku": "CSW-KC03-CNM",
+    "rec_sku_induk": "CSW-KC03",
+    "source": "rule",
+    "support_pct": 0.67,
+    "confidence": 0.1301,
+    "lift_score": 1.2148
+  },
+  {
+    "ref_sku": "CSW-TB01-SG",
+    "rank_no": 5,
+    "rec_ref_sku": "CSW-PC02-MQB",
+    "rec_sku_induk": "CSW-PC02",
+    "source": "rule",
+    "support_pct": 0.62,
+    "confidence": 0.122,
+    "lift_score": 1.4418
+  }
+]

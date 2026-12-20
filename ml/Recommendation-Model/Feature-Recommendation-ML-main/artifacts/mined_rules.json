@@ -1,0 +1,452 @@
+[
+  {
+    "antecedent": "CSW-CF06|CSW-MW07",
+    "consequent": "CSW-GS08",
+    "co_occurrence_orders": 67,
+    "support": 0.027917,
+    "confidence": 0.603604,
+    "lift": 6.801167,
+    "leverage": 0.023812,
+    "is_valid": true
+  },
+  {
+    "antecedent": "CSW-GS08|CSW-MW07",
+    "consequent": "CSW-CF06",
+    "co_occurrence_orders": 67,
+    "support": 0.027917,
+    "confidence": 0.690722,
+    "lift": 3.928275,
+    "leverage": 0.02081,
+    "is_valid": true
+  },
+  {
+    "antecedent": "CSW-GS08",
+    "consequent": "CSW-CF06",
+    "co_occurrence_orders": 125,
+    "support": 0.052083,
+    "confidence": 0.586854,
+    "lift": 3.337561,
+    "leverage": 0.036478,
+    "is_valid": true
+  },
+  {
+    "antecedent": "CSW-CF06",
+    "consequent": "CSW-GS08",
+    "co_occurrence_orders": 125,
+    "support": 0.052083,
+    "confidence": 0.296209,
+    "lift": 3.337561,
+    "leverage": 0.036478,
+    "is_valid": true
+  },
+  {
+    "antecedent": "CSW-PC02|CSW-SC05",
+    "consequent": "CSW-MW07",
+    "co_occurrence_orders": 74,
+    "support": 0.030833,
+    "confidence": 0.556391,
+    "lift": 3.321737,
+    "leverage": 0.021551,
+    "is_valid": true
+  },
+  {
+    "antecedent": "CSW-CF06|CSW-GS08",
+    "consequent": "CSW-MW07",
+    "co_occurrence_orders": 67,
+    "support": 0.027917,
+    "confidence": 0.536,
+    "lift": 3.2,
+    "leverage": 0.019193,
+    "is_valid": true
+  },
+  {
+    "antecedent": "CSW-PS04|CSW-TB01",
+    "consequent": "CSW-CF06",
+    "co_occurrence_orders": 40,
+    "support": 0.016667,
+    "confidence": 0.547945,
+    "lift": 3.116276,
+    "leverage": 0.011318,
+    "is_valid": true
+  },
+  {
+    "antecedent": "CSW-KC03|CSW-PC02",
+    "consequent": "CSW-TB01",
+    "co_occurrence_orders": 111,
+    "support": 0.04625,
+    "confidence": 0.61326,
+    "lift": 2.997603,
+    "leverage": 0.030821,
+    "is_valid": true
+  },
+  {
+    "antecedent": "CSW-MW07|CSW-SC05",
+    "consequent": "CSW-PC02",
+    "co_occurrence_orders": 74,
+    "support": 0.030833,
+    "confidence": 0.678899,
+    "lift": 2.747652,
+    "leverage": 0.019612,
+    "is_valid": true
+  },
+  {
+    "antecedent": "CSW-GS08",
+    "consequent": "CSW-MW07",
+    "co_occurrence_orders": 97,
+    "support": 0.040417,
+    "confidence": 0.455399,
+    "lift": 2.7188,
+    "leverage": 0.025551,
+    "is_valid": true
+  },
+  {
+    "antecedent": "CSW-MW07",
+    "consequent": "CSW-GS08",
+    "co_occurrence_orders": 97,
+    "support": 0.040417,
+    "confidence": 0.241294,
+    "lift": 2.7188,
+    "leverage": 0.025551,
+    "is_valid": true
+  },
+  {
+    "antecedent": "CSW-KC03|CSW-TB01",
+    "consequent": "CSW-PC02",
+    "co_occurrence_orders": 111,
+    "support": 0.04625,
+    "confidence": 0.61326,
+    "lift": 2.481995,
+    "leverage": 0.027616,
+    "is_valid": true
+  },
+  {
+    "antecedent": "CSW-CF06|CSW-PS04",
+    "consequent": "CSW-TB01",
+    "co_occurrence_orders": 40,
+    "support": 0.016667,
+    "confidence": 0.506329,
+    "lift": 2.474928,
+    "leverage": 0.009932,
+    "is_valid": true
+  },
+  {
+    "antecedent": "CSW-KC03|CSW-SC05",
+    "consequent": "CSW-PS04",
+    "co_occurrence_orders": 116,
+    "support": 0.048333,
+    "confidence": 0.560386,
+    "lift": 2.215696,
+    "leverage": 0.026519,
+    "is_valid": true
+  },
+  {
+    "antecedent": "CSW-KC03|CSW-PS04",
+    "consequent": "CSW-SC05",
+    "co_occurrence_orders": 116,
+    "support": 0.048333,
+    "confidence": 0.63388,
+    "lift": 2.072631,
+    "leverage": 0.025014,
+    "is_valid": true
+  },
+  {
+    "antecedent": "CSW-CF06|CSW-TB01",
+    "consequent": "CSW-PS04",
+    "co_occurrence_orders": 40,
+    "support": 0.016667,
+    "confidence": 0.512821,
+    "lift": 2.027626,
+    "leverage": 0.008447,
+    "is_valid": true
+  },
+  {
+    "antecedent": "CSW-MW07|CSW-PC02",
+    "consequent": "CSW-SC05",
+    "co_occurrence_orders": 74,
+    "support": 0.030833,
+    "confidence": 0.560606,
+    "lift": 1.833044,
+    "leverage": 0.014012,
+    "is_valid": true
+  },
+  {
+    "antecedent": "CSW-PC02|CSW-TB01",
+    "consequent": "CSW-KC03",
+    "co_occurrence_orders": 111,
+    "support": 0.04625,
+    "confidence": 0.546798,
+    "lift": 1.778205,
+    "leverage": 0.020241,
+    "is_valid": true
+  },
+  {
+    "antecedent": "CSW-TB01",
+    "consequent": "CSW-PC02",
+    "co_occurrence_orders": 203,
+    "support": 0.084583,
+    "confidence": 0.413442,
+    "lift": 1.67329,
+    "leverage": 0.034034,
+    "is_valid": true
+  },
+  {
+    "antecedent": "CSW-PC02",
+    "consequent": "CSW-TB01",
+    "co_occurrence_orders": 203,
+    "support": 0.084583,
+    "confidence": 0.342327,
+    "lift": 1.67329,
+    "leverage": 0.034034,
+    "is_valid": true
+  },
+  {
+    "antecedent": "CSW-PS04|CSW-SC05",
+    "consequent": "CSW-KC03",
+    "co_occurrence_orders": 116,
+    "support": 0.048333,
+    "confidence": 0.487395,
+    "lift": 1.585024,
+    "leverage": 0.01784,
+    "is_valid": true
+  },
+  {
+    "antecedent": "CSW-CF06",
+    "consequent": "CSW-MW07",
+    "co_occurrence_orders": 111,
+    "support": 0.04625,
+    "confidence": 0.263033,
+    "lift": 1.570347,
+    "leverage": 0.016798,
+    "is_valid": true
+  },
+  {
+    "antecedent": "CSW-MW07",
+    "consequent": "CSW-CF06",
+    "co_occurrence_orders": 111,
+    "support": 0.04625,
+    "confidence": 0.276119,
+    "lift": 1.570347,
+    "leverage": 0.016798,
+    "is_valid": true
+  },
+  {
+    "antecedent": "CSW-PC02",
+    "consequent": "CSW-MW07",
+    "co_occurrence_orders": 132,
+    "support": 0.055,
+    "confidence": 0.222597,
+    "lift": 1.328937,
+    "leverage": 0.013614,
+    "is_valid": true
+  },
+  {
+    "antecedent": "CSW-MW07",
+    "consequent": "CSW-PC02",
+    "co_occurrence_orders": 132,
+    "support": 0.055,
+    "confidence": 0.328358,
+    "lift": 1.328937,
+    "leverage": 0.013614,
+    "is_valid": true
+  },
+  {
+    "antecedent": "CSW-SC05",
+    "consequent": "CSW-PS04",
+    "co_occurrence_orders": 238,
+    "support": 0.099167,
+    "confidence": 0.324251,
+    "lift": 1.282046,
+    "leverage": 0.021816,
+    "is_valid": true
+  },
+  {
+    "antecedent": "CSW-PS04",
+    "consequent": "CSW-SC05",
+    "co_occurrence_orders": 238,
+    "support": 0.099167,
+    "confidence": 0.392092,
+    "lift": 1.282046,
+    "leverage": 0.021816,
+    "is_valid": true
+  },
+  {
+    "antecedent": "CSW-TB01",
+    "consequent": "CSW-KC03",
+    "co_occurrence_orders": 181,
+    "support": 0.075417,
+    "confidence": 0.368635,
+    "lift": 1.198814,
+    "leverage": 0.012507,
+    "is_valid": true
+  },
+  {
+    "antecedent": "CSW-KC03",
+    "consequent": "CSW-TB01",
+    "co_occurrence_orders": 181,
+    "support": 0.075417,
+    "confidence": 0.245257,
+    "lift": 1.198814,
+    "leverage": 0.012507,
+    "is_valid": true
+  },
+  {
+    "antecedent": "CSW-KC03",
+    "consequent": "CSW-PC02",
+    "co_occurrence_orders": 181,
+    "support": 0.075417,
+    "confidence": 0.245257,
+    "lift": 0.99261,
+    "leverage": -0.000561,
+    "is_valid": true
+  },
+  {
+    "antecedent": "CSW-PC02",
+    "consequent": "CSW-KC03",
+    "co_occurrence_orders": 181,
+    "support": 0.075417,
+    "confidence": 0.305228,
+    "lift": 0.99261,
+    "leverage": -0.000561,
+    "is_valid": true
+  },
+  {
+    "antecedent": "CSW-PS04",
+    "consequent": "CSW-KC03",
+    "co_occurrence_orders": 183,
+    "support": 0.07625,
+    "confidence": 0.301483,
+    "lift": 0.980432,
+    "leverage": -0.001522,
+    "is_valid": true
+  },
+  {
+    "antecedent": "CSW-KC03",
+    "consequent": "CSW-PS04",
+    "co_occurrence_orders": 183,
+    "support": 0.07625,
+    "confidence": 0.247967,
+    "lift": 0.980432,
+    "leverage": -0.001522,
+    "is_valid": true
+  },
+  {
+    "antecedent": "CSW-SC05",
+    "consequent": "CSW-KC03",
+    "co_occurrence_orders": 207,
+    "support": 0.08625,
+    "confidence": 0.282016,
+    "lift": 0.917126,
+    "leverage": -0.007794,
+    "is_valid": true
+  },
+  {
+    "antecedent": "CSW-KC03",
+    "consequent": "CSW-SC05",
+    "co_occurrence_orders": 207,
+    "support": 0.08625,
+    "confidence": 0.280488,
+    "lift": 0.917126,
+    "leverage": -0.007794,
+    "is_valid": true
+  },
+  {
+    "antecedent": "CSW-TB01",
+    "consequent": "CSW-CF06",
+    "co_occurrence_orders": 78,
+    "support": 0.0325,
+    "confidence": 0.158859,
+    "lift": 0.903466,
+    "leverage": -0.003473,
+    "is_valid": true
+  },
+  {
+    "antecedent": "CSW-CF06",
+    "consequent": "CSW-TB01",
+    "co_occurrence_orders": 78,
+    "support": 0.0325,
+    "confidence": 0.184834,
+    "lift": 0.903466,
+    "leverage": -0.003473,
+    "is_valid": true
+  },
+  {
+    "antecedent": "CSW-SC05",
+    "consequent": "CSW-MW07",
+    "co_occurrence_orders": 109,
+    "support": 0.045417,
+    "confidence": 0.148501,
+    "lift": 0.886575,
+    "leverage": -0.00581,
+    "is_valid": true
+  },
+  {
+    "antecedent": "CSW-MW07",
+    "consequent": "CSW-SC05",
+    "co_occurrence_orders": 109,
+    "support": 0.045417,
+    "confidence": 0.271144,
+    "lift": 0.886575,
+    "leverage": -0.00581,
+    "is_valid": true
+  },
+  {
+    "antecedent": "CSW-PS04",
+    "consequent": "CSW-CF06",
+    "co_occurrence_orders": 79,
+    "support": 0.032917,
+    "confidence": 0.130148,
+    "lift": 0.74018,
+    "leverage": -0.011555,
+    "is_valid": true
+  },
+  {
+    "antecedent": "CSW-CF06",
+    "consequent": "CSW-PS04",
+    "co_occurrence_orders": 79,
+    "support": 0.032917,
+    "confidence": 0.187204,
+    "lift": 0.74018,
+    "leverage": -0.011555,
+    "is_valid": true
+  },
+  {
+    "antecedent": "CSW-SC05",
+    "consequent": "CSW-PC02",
+    "co_occurrence_orders": 133,
+    "support": 0.055417,
+    "confidence": 0.181199,
+    "lift": 0.733351,
+    "leverage": -0.02015,
+    "is_valid": true
+  },
+  {
+    "antecedent": "CSW-PC02",
+    "consequent": "CSW-SC05",
+    "co_occurrence_orders": 133,
+    "support": 0.055417,
+    "confidence": 0.224283,
+    "lift": 0.733351,
+    "leverage": -0.02015,
+    "is_valid": true
+  },
+  {
+    "antecedent": "CSW-TB01",
+    "consequent": "CSW-PS04",
+    "co_occurrence_orders": 73,
+    "support": 0.030417,
+    "confidence": 0.148676,
+    "lift": 0.587846,
+    "leverage": -0.021326,
+    "is_valid": true
+  },
+  {
+    "antecedent": "CSW-PS04",
+    "consequent": "CSW-TB01",
+    "co_occurrence_orders": 73,
+    "support": 0.030417,
+    "confidence": 0.120264,
+    "lift": 0.587846,
+    "leverage": -0.021326,
+    "is_valid": true
+  }
+]

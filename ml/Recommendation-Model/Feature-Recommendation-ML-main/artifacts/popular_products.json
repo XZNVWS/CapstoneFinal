@@ -1,0 +1,42 @@
+[
+  {
+    "rank_no": 1,
+    "sku_induk": "CSW-KC03",
+    "featured_ref_sku": "CSW-KC03-CNM"
+  },
+  {
+    "rank_no": 2,
+    "sku_induk": "CSW-SC05",
+    "featured_ref_sku": "CSW-SC05-SSC"
+  },
+  {
+    "rank_no": 3,
+    "sku_induk": "CSW-PS04",
+    "featured_ref_sku": "CSW-PS04-MWO"
+  },
+  {
+    "rank_no": 4,
+    "sku_induk": "CSW-PC02",
+    "featured_ref_sku": "CSW-PC02-MQB"
+  },
+  {
+    "rank_no": 5,
+    "sku_induk": "CSW-TB01",
+    "featured_ref_sku": "CSW-TB01-BW"
+  },
+  {
+    "rank_no": 6,
+    "sku_induk": "CSW-CF06",
+    "featured_ref_sku": "CSW-CF06-SSK"
+  },
+  {
+    "rank_no": 7,
+    "sku_induk": "CSW-MW07",
+    "featured_ref_sku": "CSW-MW07-CBR"
+  },
+  {
+    "rank_no": 8,
+    "sku_induk": "CSW-GS08",
+    "featured_ref_sku": "CSW-GS08-STB"
+  }
+]
