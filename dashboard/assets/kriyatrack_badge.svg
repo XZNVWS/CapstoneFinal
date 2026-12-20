@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" fill="none">
+  <rect x="8" y="8" width="240" height="240" rx="58" fill="#173324"/>
+  <rect x="18" y="18" width="220" height="220" rx="48" fill="none" stroke="#2E7D5B" stroke-width="2.5" stroke-opacity="0.55"/>
+  <!-- Left vertical pillar of K -->
+  <path d="M78 62V194" stroke="#F4F7F5" stroke-width="22" stroke-linecap="round"/>
+  <!-- Upper diagonal wing curving like a trend line -->
+  <path d="M174 70L100 128" stroke="#F4F7F5" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Lower diagonal leg in muted sage-emerald -->
+  <path d="M108 124L176 190" stroke="#7DA692" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Subtle gold craft stitch/growth dot -->
+  <circle cx="182" cy="64" r="14" fill="#C2883A"/>
+</svg>
