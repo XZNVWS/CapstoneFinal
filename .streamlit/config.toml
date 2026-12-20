@@ -1,0 +1,11 @@
+[theme]
+primaryColor = "#2E7D5B"
+font = "sans serif"
+
+[server]
+headless = true
+enableCORS = false
+enableXsrfProtection = true
+
+[browser]
+gatherUsageStats = false
