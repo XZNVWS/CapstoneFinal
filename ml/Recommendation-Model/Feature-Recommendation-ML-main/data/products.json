@@ -1,0 +1,202 @@
+[
+  {
+    "sku_induk": "CSW-CF06",
+    "ref_sku": "CSW-CF06-MB3",
+    "name": "Crochet Flower",
+    "variant": "Mini Bouquet 3 Tangkai",
+    "category": "Rajutan & Dekorasi",
+    "price": 48000
+  },
+  {
+    "sku_induk": "CSW-CF06",
+    "ref_sku": "CSW-CF06-SSK",
+    "name": "Crochet Flower",
+    "variant": "Single Sunflower - Kuning",
+    "category": "Rajutan & Dekorasi",
+    "price": 38000
+  },
+  {
+    "sku_induk": "CSW-CF06",
+    "ref_sku": "CSW-CF06-STP",
+    "name": "Crochet Flower",
+    "variant": "Single Tulip - Dusty Pink",
+    "category": "Rajutan & Dekorasi",
+    "price": 35000
+  },
+  {
+    "sku_induk": "CSW-GS08",
+    "ref_sku": "CSW-GS08-STA",
+    "name": "Gift Set Handmade",
+    "variant": "Set A (Pouch + Scrunchie + Keychain)",
+    "category": "Paket Hadiah (Gift Set)",
+    "price": 145000
+  },
+  {
+    "sku_induk": "CSW-GS08",
+    "ref_sku": "CSW-GS08-STB",
+    "name": "Gift Set Handmade",
+    "variant": "Set B (Tote Bag + Crochet Flower + Kartu)",
+    "category": "Paket Hadiah (Gift Set)",
+    "price": 165000
+  },
+  {
+    "sku_induk": "CSW-GS08",
+    "ref_sku": "CSW-GS08-STC",
+    "name": "Gift Set Handmade",
+    "variant": "Set C Custom Hampers Spesial",
+    "category": "Paket Hadiah (Gift Set)",
+    "price": 175000
+  },
+  {
+    "sku_induk": "CSW-KC03",
+    "ref_sku": "CSW-KC03-CBR",
+    "name": "Keychain Handmade",
+    "variant": "Crochet Bear - Cokelat",
+    "category": "Aksesori Gantungan",
+    "price": 20000
+  },
+  {
+    "sku_induk": "CSW-KC03",
+    "ref_sku": "CSW-KC03-CNM",
+    "name": "Keychain Handmade",
+    "variant": "Custom Nama Manik - Pastel",
+    "category": "Aksesori Gantungan",
+    "price": 22000
+  },
+  {
+    "sku_induk": "CSW-KC03",
+    "ref_sku": "CSW-KC03-MCT",
+    "name": "Keychain Handmade",
+    "variant": "Macrame Mini - Terracotta",
+    "category": "Aksesori Gantungan",
+    "price": 18000
+  },
+  {
+    "sku_induk": "CSW-MW07",
+    "ref_sku": "CSW-MW07-CBR",
+    "name": "Mini Wallet Custom",
+    "variant": "Custom Bordir Nama - Rose",
+    "category": "Tas & Dompet",
+    "price": 75000
+  },
+  {
+    "sku_induk": "CSW-MW07",
+    "ref_sku": "CSW-MW07-CHM",
+    "name": "Mini Wallet Custom",
+    "variant": "Card Holder Quilted - Mocha",
+    "category": "Tas & Dompet",
+    "price": 65000
+  },
+  {
+    "sku_induk": "CSW-MW07",
+    "ref_sku": "CSW-MW07-ZPN",
+    "name": "Mini Wallet Custom",
+    "variant": "Zipper Pouch Wallet - Navy",
+    "category": "Tas & Dompet",
+    "price": 68000
+  },
+  {
+    "sku_induk": "CSW-PC02",
+    "ref_sku": "CSW-PC02-LCI",
+    "name": "Pouch Custom",
+    "variant": "Large Custom Inisial - Cream",
+    "category": "Pouch & Organizer",
+    "price": 52000
+  },
+  {
+    "sku_induk": "CSW-PC02",
+    "ref_sku": "CSW-PC02-MQB",
+    "name": "Pouch Custom",
+    "variant": "Medium Quilted - Sky Blue",
+    "category": "Pouch & Organizer",
+    "price": 45000
+  },
+  {
+    "sku_induk": "CSW-PC02",
+    "ref_sku": "CSW-PC02-MQP",
+    "name": "Pouch Custom",
+    "variant": "Medium Quilted - Dusty Pink",
+    "category": "Pouch & Organizer",
+    "price": 45000
+  },
+  {
+    "sku_induk": "CSW-PS04",
+    "ref_sku": "CSW-PS04-BPS",
+    "name": "Phone Strap Custom",
+    "variant": "Beads Pastel - Standard",
+    "category": "Aksesori Gantungan",
+    "price": 25000
+  },
+  {
+    "sku_induk": "CSW-PS04",
+    "ref_sku": "CSW-PS04-CNC",
+    "name": "Phone Strap Custom",
+    "variant": "Custom Nama + Charm Bunga",
+    "category": "Aksesori Gantungan",
+    "price": 30000
+  },
+  {
+    "sku_induk": "CSW-PS04",
+    "ref_sku": "CSW-PS04-MWO",
+    "name": "Phone Strap Custom",
+    "variant": "Macrame Wristlet - Olive",
+    "category": "Aksesori Gantungan",
+    "price": 28000
+  },
+  {
+    "sku_induk": "CSW-SC05",
+    "ref_sku": "CSW-SC05-KJB",
+    "name": "Scrunchie Handmade",
+    "variant": "Katun Jepang - Motif Bunga",
+    "category": "Aksesori Rambut",
+    "price": 15000
+  },
+  {
+    "sku_induk": "CSW-SC05",
+    "ref_sku": "CSW-SC05-OJP",
+    "name": "Scrunchie Handmade",
+    "variant": "Organza Jumbo - Pearl",
+    "category": "Aksesori Rambut",
+    "price": 18000
+  },
+  {
+    "sku_induk": "CSW-SC05",
+    "ref_sku": "CSW-SC05-SSC",
+    "name": "Scrunchie Handmade",
+    "variant": "Satin Silk - Champagne",
+    "category": "Aksesori Rambut",
+    "price": 15000
+  },
+  {
+    "sku_induk": "CSW-TB01",
+    "ref_sku": "CSW-TB01-BW",
+    "name": "Tote Bag Handmade",
+    "variant": "Kanvas Polos - Broken White",
+    "category": "Tas & Dompet",
+    "price": 85000
+  },
+  {
+    "sku_induk": "CSW-TB01",
+    "ref_sku": "CSW-TB01-CBK",
+    "name": "Tote Bag Handmade",
+    "variant": "Custom Bordir Nama - Krem",
+    "category": "Tas & Dompet",
+    "price": 95000
+  },
+  {
+    "sku_induk": "CSW-TB01",
+    "ref_sku": "CSW-TB01-CBL",
+    "name": "Tote Bag Handmade",
+    "variant": "Custom Bordir Bunga - Lilac",
+    "category": "Tas & Dompet",
+    "price": 98000
+  },
+  {
+    "sku_induk": "CSW-TB01",
+    "ref_sku": "CSW-TB01-SG",
+    "name": "Tote Bag Handmade",
+    "variant": "Kanvas Polos - Sage Green",
+    "category": "Tas & Dompet",
+    "price": 85000
+  }
+]

@@ -1,0 +1,470 @@
+{
+  "model_version": "1.1.0",
+  "trained_on": "2026-12-19",
+  "data_disclaimer": "Data sintetis (simulasi), bukan transaksi asli Chiessewby",
+  "n_orders": 2400,
+  "n_users": 1037,
+  "n_items": 8,
+  "k": 3,
+  "seed": 42,
+  "fbt_config": {
+    "rank_by": "lift",
+    "min_lift": 0.0,
+    "min_support": 0.015,
+    "algo": "fpgrowth",
+    "max_len": 3,
+    "fallback": "popularity"
+  },
+  "user_model_name": {
+    "discovery": "Popularity",
+    "repeat_ok": "Popularity"
+  },
+  "user_model_selection_rule": "kandidat validasi terbaik dipakai hanya jika CI95 selisih NDCG@3 vs Popularity > 0 di test; jika tidak -> Popularity",
+  "metrics_fbt_test": [
+    {
+      "strategy": "random",
+      "precision": 0.2034,
+      "recall": 0.4214,
+      "hit": 0.5562,
+      "ndcg": 0.3335,
+      "map": 0.2721,
+      "rule_coverage": 0.0,
+      "avg_recs": 3.0,
+      "n_seeds": 649.0
+    },
+    {
+      "strategy": "popularity",
+      "precision": 0.2655,
+      "recall": 0.5462,
+      "hit": 0.6471,
+      "ndcg": 0.4551,
+      "map": 0.4014,
+      "rule_coverage": 0.0,
+      "avg_recs": 3.0,
+      "n_seeds": 649.0
+    },
+    {
+      "strategy": "cooc_count",
+      "precision": 0.3739,
+      "recall": 0.7735,
+      "hit": 0.8675,
+      "ndcg": 0.6624,
+      "map": 0.6046,
+      "rule_coverage": 1.0,
+      "avg_recs": 3.0,
+      "n_seeds": 649.0
+    },
+    {
+      "strategy": "cosine",
+      "precision": 0.3739,
+      "recall": 0.7735,
+      "hit": 0.8644,
+      "ndcg": 0.6484,
+      "map": 0.588,
+      "rule_coverage": 1.0,
+      "avg_recs": 3.0,
+      "n_seeds": 649.0
+    },
+    {
+      "strategy": "confidence_all",
+      "precision": 0.3739,
+      "recall": 0.7735,
+      "hit": 0.8675,
+      "ndcg": 0.6624,
+      "map": 0.6046,
+      "rule_coverage": 1.0,
+      "avg_recs": 3.0,
+      "n_seeds": 649.0
+    },
+    {
+      "strategy": "lift_all",
+      "precision": 0.3698,
+      "recall": 0.7612,
+      "hit": 0.8505,
+      "ndcg": 0.6365,
+      "map": 0.5733,
+      "rule_coverage": 1.0,
+      "avg_recs": 3.0,
+      "n_seeds": 649.0
+    },
+    {
+      "strategy": "lift_valid",
+      "precision": 0.2404,
+      "recall": 0.51,
+      "hit": 0.6194,
+      "ndcg": 0.4826,
+      "map": 0.4427,
+      "rule_coverage": 1.0,
+      "avg_recs": 1.6179,
+      "n_seeds": 649.0
+    },
+    {
+      "strategy": "lift_valid+pop",
+      "precision": 0.3698,
+      "recall": 0.7689,
+      "hit": 0.8336,
+      "ndcg": 0.6468,
+      "map": 0.5886,
+      "rule_coverage": 1.0,
+      "avg_recs": 3.0,
+      "n_seeds": 649.0
+    },
+    {
+      "strategy": "conf_valid+pop",
+      "precision": 0.3698,
+      "recall": 0.7689,
+      "hit": 0.8336,
+      "ndcg": 0.6564,
+      "map": 0.5995,
+      "rule_coverage": 1.0,
+      "avg_recs": 3.0,
+      "n_seeds": 649.0
+    },
+    {
+      "strategy": "TERPILIH: lift_valid+pop (min_lift=0.0)",
+      "precision": 0.3703,
+      "recall": 0.7635,
+      "hit": 0.8521,
+      "ndcg": 0.6376,
+      "map": 0.5741,
+      "rule_coverage": 1.0,
+      "avg_recs": 3.0,
+      "n_seeds": 649.0
+    }
+  ],
+  "metrics_user_test": {
+    "discovery": [
+      {
+        "index": "Random",
+        "precision": 0.2816,
+        "recall": 0.5862,
+        "hit": 0.697,
+        "ndcg": 0.4515,
+        "map": 0.3779,
+        "coverage": 1.0,
+        "n_users": 528.0
+      },
+      {
+        "index": "Popularity",
+        "precision": 0.3396,
+        "recall": 0.7232,
+        "hit": 0.7973,
+        "ndcg": 0.5967,
+        "map": 0.5342,
+        "coverage": 1.0,
+        "n_users": 528.0
+      },
+      {
+        "index": "Trending Popularity",
+        "precision": 0.3396,
+        "recall": 0.7232,
+        "hit": 0.7973,
+        "ndcg": 0.5999,
+        "map": 0.539,
+        "coverage": 1.0,
+        "n_users": 528.0
+      },
+      {
+        "index": "History (repeat)",
+        "precision": 0.3396,
+        "recall": 0.7232,
+        "hit": 0.7973,
+        "ndcg": 0.5967,
+        "map": 0.5342,
+        "coverage": 1.0,
+        "n_users": 528.0
+      },
+      {
+        "index": "Content-Based",
+        "precision": 0.2759,
+        "recall": 0.5698,
+        "hit": 0.6951,
+        "ndcg": 0.4622,
+        "map": 0.3953,
+        "coverage": 1.0,
+        "n_users": 528.0
+      },
+      {
+        "index": "Item-KNN CF",
+        "precision": 0.3093,
+        "recall": 0.6689,
+        "hit": 0.7595,
+        "ndcg": 0.5416,
+        "map": 0.4768,
+        "coverage": 1.0,
+        "n_users": 528.0
+      },
+      {
+        "index": "User-KNN CF",
+        "precision": 0.3308,
+        "recall": 0.7061,
+        "hit": 0.786,
+        "ndcg": 0.5717,
+        "map": 0.5048,
+        "coverage": 1.0,
+        "n_users": 528.0
+      },
+      {
+        "index": "SVD (MF)",
+        "precision": 0.3415,
+        "recall": 0.7298,
+        "hit": 0.7973,
+        "ndcg": 0.6023,
+        "map": 0.5412,
+        "coverage": 1.0,
+        "n_users": 528.0
+      },
+      {
+        "index": "ALS (implicit MF)",
+        "precision": 0.322,
+        "recall": 0.6976,
+        "hit": 0.7689,
+        "ndcg": 0.5596,
+        "map": 0.4951,
+        "coverage": 1.0,
+        "n_users": 528.0
+      },
+      {
+        "index": "Association Rules",
+        "precision": 0.3018,
+        "recall": 0.6566,
+        "hit": 0.7595,
+        "ndcg": 0.5152,
+        "map": 0.4429,
+        "coverage": 1.0,
+        "n_users": 528.0
+      },
+      {
+        "index": "Hybrid",
+        "precision": 0.3232,
+        "recall": 0.6995,
+        "hit": 0.7784,
+        "ndcg": 0.5623,
+        "map": 0.496,
+        "coverage": 1.0,
+        "n_users": 528.0
+      }
+    ],
+    "repeat_ok": [
+      {
+        "index": "Random",
+        "precision": 0.2196,
+        "recall": 0.373,
+        "hit": 0.5608,
+        "ndcg": 0.3001,
+        "map": 0.233,
+        "coverage": 1.0,
+        "n_users": 715.0
+      },
+      {
+        "index": "Popularity",
+        "precision": 0.2848,
+        "recall": 0.5063,
+        "hit": 0.642,
+        "ndcg": 0.4237,
+        "map": 0.3639,
+        "coverage": 0.375,
+        "n_users": 715.0
+      },
+      {
+        "index": "Trending Popularity",
+        "precision": 0.2848,
+        "recall": 0.5063,
+        "hit": 0.642,
+        "ndcg": 0.4215,
+        "map": 0.3587,
+        "coverage": 0.375,
+        "n_users": 715.0
+      },
+      {
+        "index": "History (repeat)",
+        "precision": 0.2746,
+        "recall": 0.4865,
+        "hit": 0.6517,
+        "ndcg": 0.4253,
+        "map": 0.3627,
+        "coverage": 1.0,
+        "n_users": 715.0
+      },
+      {
+        "index": "Content-Based",
+        "precision": 0.2578,
+        "recall": 0.4506,
+        "hit": 0.6224,
+        "ndcg": 0.4016,
+        "map": 0.3418,
+        "coverage": 1.0,
+        "n_users": 715.0
+      },
+      {
+        "index": "Item-KNN CF",
+        "precision": 0.2517,
+        "recall": 0.4252,
+        "hit": 0.6042,
+        "ndcg": 0.3612,
+        "map": 0.2946,
+        "coverage": 1.0,
+        "n_users": 715.0
+      },
+      {
+        "index": "User-KNN CF",
+        "precision": 0.2634,
+        "recall": 0.4548,
+        "hit": 0.6056,
+        "ndcg": 0.3985,
+        "map": 0.3418,
+        "coverage": 1.0,
+        "n_users": 715.0
+      },
+      {
+        "index": "SVD (MF)",
+        "precision": 0.2834,
+        "recall": 0.486,
+        "hit": 0.6238,
+        "ndcg": 0.4072,
+        "map": 0.3479,
+        "coverage": 0.625,
+        "n_users": 715.0
+      },
+      {
+        "index": "ALS (implicit MF)",
+        "precision": 0.2531,
+        "recall": 0.4483,
+        "hit": 0.5888,
+        "ndcg": 0.3738,
+        "map": 0.3141,
+        "coverage": 0.875,
+        "n_users": 715.0
+      },
+      {
+        "index": "Association Rules",
+        "precision": 0.2359,
+        "recall": 0.4147,
+        "hit": 0.5874,
+        "ndcg": 0.3404,
+        "map": 0.2752,
+        "coverage": 1.0,
+        "n_users": 715.0
+      },
+      {
+        "index": "Hybrid",
+        "precision": 0.2839,
+        "recall": 0.4984,
+        "hit": 0.6615,
+        "ndcg": 0.4211,
+        "map": 0.3542,
+        "coverage": 1.0,
+        "n_users": 715.0
+      }
+    ]
+  },
+  "libs": {
+    "python": "3.13.18",
+    "pandas": "2.2.3",
+    "numpy": "2.4.6",
+    "scikit-learn": "1.6.1",
+    "mlxtend": "0.23.4"
+  },
+  "fbt_variant_config": {
+    "min_support": 0.003,
+    "rank_by": "confidence",
+    "min_lift": 0.0,
+    "algo": "fpgrowth",
+    "max_len": 3,
+    "fallback": "popularity (bukan varian dari produk induk yang sama)"
+  },
+  "metrics_fbt_variant_test_k3": [
+    {
+      "strategy": "random",
+      "precision": 0.0616,
+      "recall": 0.1233,
+      "hit": 0.1787,
+      "ndcg": 0.1005,
+      "map": 0.08,
+      "avg_recs": 3.0
+    },
+    {
+      "strategy": "popularity",
+      "precision": 0.0822,
+      "recall": 0.1664,
+      "hit": 0.2373,
+      "ndcg": 0.1269,
+      "map": 0.0994,
+      "avg_recs": 3.0
+    },
+    {
+      "strategy": "confidence_all",
+      "precision": 0.1459,
+      "recall": 0.2966,
+      "hit": 0.4022,
+      "ndcg": 0.2408,
+      "map": 0.1971,
+      "avg_recs": 3.0
+    },
+    {
+      "strategy": "TERPILIH (aturan level varian + fallback)",
+      "precision": 0.1448,
+      "recall": 0.2943,
+      "hit": 0.4006,
+      "ndcg": 0.2368,
+      "map": 0.1914,
+      "avg_recs": 3.0
+    },
+    {
+      "strategy": "induk -> varian terlaris (aturan level induk)",
+      "precision": 0.1135,
+      "recall": 0.2419,
+      "hit": 0.322,
+      "ndcg": 0.2004,
+      "map": 0.1691,
+      "avg_recs": 3.0
+    }
+  ],
+  "metrics_fbt_variant_test_k5": [
+    {
+      "strategy": "random",
+      "precision": 0.0632,
+      "recall": 0.2203,
+      "hit": 0.2989,
+      "ndcg": 0.1427,
+      "map": 0.1023,
+      "avg_recs": 5.0
+    },
+    {
+      "strategy": "popularity",
+      "precision": 0.0854,
+      "recall": 0.2851,
+      "hit": 0.3945,
+      "ndcg": 0.1813,
+      "map": 0.1289,
+      "avg_recs": 5.0
+    },
+    {
+      "strategy": "confidence_all",
+      "precision": 0.1458,
+      "recall": 0.4977,
+      "hit": 0.5948,
+      "ndcg": 0.331,
+      "map": 0.2528,
+      "avg_recs": 5.0
+    },
+    {
+      "strategy": "TERPILIH (aturan level varian + fallback)",
+      "precision": 0.1445,
+      "recall": 0.4923,
+      "hit": 0.5855,
+      "ndcg": 0.3262,
+      "map": 0.2476,
+      "avg_recs": 5.0
+    },
+    {
+      "strategy": "induk -> varian terlaris (aturan level induk)",
+      "precision": 0.0851,
+      "recall": 0.3059,
+      "hit": 0.3945,
+      "ndcg": 0.2293,
+      "map": 0.1859,
+      "avg_recs": 5.0
+    }
+  ]
+}
